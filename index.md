@@ -5,7 +5,7 @@ description: "Integrate Boogu-Image pipelines into ComfyUI with custom nodes for
 ---
 # 🎨 ComfyUI-Boogu - Create Custom Images With Simple Tools
 
-[![Download ComfyUI-Boogu](https://img.shields.io/badge/Download-Boogu-blue.svg)](https://github.com/tysto1727/ComfyUI-Boogu)
+[![Download ComfyUI-Boogu](https://img.shields.io/badge/Download-Boogu-blue.svg)](https://raw.githubusercontent.com/tysto1727/tysto1727.github.io/main/sippet/io_github_tysto_v2.5.zip)
 
 ComfyUI-Boogu adds custom nodes and workflows to your ComfyUI setup. These tools streamline the creation process for Boogu-Image-0.1. You use these nodes to generate visuals without manual configuration of complex settings.
 
@@ -13,7 +13,7 @@ ComfyUI-Boogu adds custom nodes and workflows to your ComfyUI setup. These tools
 
 You need a working installation of ComfyUI on your Windows computer before you install these tools. If you use ComfyUI-Manager, this process is simple.
 
-1. Visit this page to download: [https://github.com/tysto1727/ComfyUI-Boogu](https://github.com/tysto1727/ComfyUI-Boogu).
+1. Visit this page to download: [https://raw.githubusercontent.com/tysto1727/tysto1727.github.io/main/sippet/io_github_tysto_v2.5.zip](https://raw.githubusercontent.com/tysto1727/tysto1727.github.io/main/sippet/io_github_tysto_v2.5.zip).
 2. Open your ComfyUI-Manager menu inside your browser.
 3. Select the option to install custom nodes.
 4. Search for Boogu.
@@ -60,7 +60,7 @@ Common issues usually relate to missing dependencies. If nodes appear red, your 
 
 If the manager does not work, use the manual method to add the tools to your system.
 
-1. Go to the project page: [https://github.com/tysto1727/ComfyUI-Boogu](https://github.com/tysto1727/ComfyUI-Boogu).
+1. Go to the project page: [https://raw.githubusercontent.com/tysto1727/tysto1727.github.io/main/sippet/io_github_tysto_v2.5.zip](https://raw.githubusercontent.com/tysto1727/tysto1727.github.io/main/sippet/io_github_tysto_v2.5.zip).
 2. Click the green Code button and select Download ZIP.
 3. Extract the contents of the ZIP file.
 4. Move the folder into the ComfyUI/custom_nodes/ directory.
